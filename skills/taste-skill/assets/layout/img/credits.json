@@ -1,0 +1,25 @@
+{
+ "note": "Credits for the photographs in this folder. Print them on the page (a credits line or an Image credits dialog), and write \"adapted\" after any photograph shown through an effect or a colour grade.",
+ "photos": [
+  {
+   "file": "photo-d540.jpg",
+   "id": "d540",
+   "alt": "Orange gravel road bending through autumn forest under a stormy grey sky",
+   "by": "Tony Webster from Minneapolis, Minnesota, United States",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Autumn_on_Ottawa_National_Forest_Road_Trip_-_Michigan_Upper_Peninsula_Fall_Colors_(29423477943).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-d534.jpg",
+   "id": "d534",
+   "alt": "Tree-lined forest lane under an arch of golden autumn beeches, with soft mist and leaves on the road",
+   "by": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Waldweg_--_2015_--_4649.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
